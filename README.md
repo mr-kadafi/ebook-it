@@ -245,10 +245,6 @@ Jika menggunakan VirtualHost, akses domain lokal yang telah dikonfigurasi.
 
 ## Dokumentasi Screenshot
 
-Seluruh screenshot dokumentasi antarmuka disimpan pada direktori `screenshots/`. Screenshot mencakup proses autentikasi, pengelolaan data, pencarian, filter, popup cover, membaca buku, logout, serta tampilan responsif Admin dan User.
-
-> Nama file di bawah harus sama persis dengan nama file yang ada di repository. Jika terdapat spasi atau perbedaan ekstensi, sesuaikan nama file atau ubah referensi Markdown ini.
-
 ### A. Administrator
 
 #### Login, Dashboard, dan Logout
