@@ -298,7 +298,7 @@ Jika menggunakan VirtualHost, akses domain lokal yang telah dikonfigurasi.
 |---|---|
 | Login responsif | ![Login responsif](screenshots/admin_responsif_login.png) |
 | Login berhasil responsif | ![Login berhasil responsif](screenshots/admin_responsif_login_berhasil.png) |
-| Login gagal responsif | ![Login tidak berhasil responsif](screenshots/admin_responsif_login_gagal) |
+| Login gagal responsif | ![Login tidak berhasil responsif](screenshots/admin_responsif_login_gagal.png) |
 | Dashboard responsif | ![Dashboard responsif](screenshots/admin_responsif_dashboard.png) |
 | Sidebar responsif | ![Sidebar responsif](screenshots/admin_responsif_dashboard_sidebar.png) |
 | Data buku responsif | ![Data buku responsif](screenshots/admin_responsif_data_buku.png) |
