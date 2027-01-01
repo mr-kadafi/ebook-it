@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r"""# EBook-IT — Aplikasi Katalog Buku Digital Teknologi Informasi
+EBook-IT — Aplikasi Katalog Buku Digital Teknologi Informasi
 
 Aplikasi **EBook-IT** merupakan aplikasi katalog buku digital berbasis web yang berfokus pada bidang teknologi informasi (*Information Technology*). Aplikasi ini dikembangkan sebagai proyek Ujian Akhir Semester (UAS) mata kuliah **Pemrograman Web** dengan menerapkan konsep **Object-Oriented Programming (OOP)**, pemrograman modular, dan routing menggunakan `.htaccess`.
 
@@ -21,7 +19,6 @@ EBook-IT menyediakan dua jenis hak akses, yaitu **Administrator** dan **User**. 
 | Semester | 3 |
 | Kelas | I253C |
 | Dosen Pengampu | Agung Nugroho, S.Kom., M.Kom. |
-| Praktikum | Praktikum 13 — Testing, Debugging, Evaluasi Performa dan Usability |
 | Pertemuan | 16 (Offline) |
 | Tanggal pada laporan | 9 Januari 2026 |
 
@@ -32,7 +29,6 @@ EBook-IT menyediakan dua jenis hak akses, yaitu **Administrator** dan **User**. 
 - **Video dokumentasi YouTube:** `[Tambahkan URL video YouTube setelah diunggah]`
 - **Laporan dokumentasi PDF:** `[Tambahkan tautan file PDF laporan]`
 
-> Video dokumentasi telah disiapkan dan akan ditambahkan setelah proses upload ke YouTube. Sesuai ketentuan UAS, durasi video maksimal 10 menit.
 
 ## Fitur Aplikasi
 
@@ -391,17 +387,6 @@ Beberapa mekanisme keamanan yang diterapkan berdasarkan implementasi aplikasi:
 - Pastikan tautan baca buku dan file cover yang diperlukan tersedia agar fitur katalog dapat berjalan dengan baik.
 - Periksa kembali nama file screenshot agar seluruh gambar dapat ditampilkan oleh GitHub.
 
-## Identitas Akun Demo
-
-Akun demo untuk pengujian dapat dicantumkan pada bagian ini setelah dipastikan aman untuk dibagikan.
-
-| Role | Username | Password |
-|---|---|---|
-| Administrator | `[Isi username demo]` | `[Isi password demo]` |
-| User | `[Isi username demo]` | `[Isi password demo]` |
-
-> **Keamanan:** Jangan gunakan password akun pribadi, password hosting, atau password produksi pada README repository publik. Buat kredensial demo khusus dengan hak akses dan data yang aman.
-
 ## Laporan dan Video Dokumentasi
 
 Dokumentasi pendukung proyek:
@@ -420,13 +405,3 @@ Link pengumpulan proyek sesuai ketentuan:
 
 [Form Submit Project UAS Pemrograman Web](https://forms.gle/xoCtWAd2iy1yFTjZ6)
 
----
-
-**Dibuat oleh Mu’ammar Kadafi**  
-Program Studi Teknik Informatika — Kelas I253C  
-Proyek UAS Pemrograman Web
-"""
-
-path = Path("/mnt/data/README.md")
-path.write_text(content, encoding="utf-8")
-print(f"README berhasil dibuat: {path}")
