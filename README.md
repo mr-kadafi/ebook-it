@@ -274,7 +274,7 @@ Jika menggunakan VirtualHost, akses domain lokal yang telah dikonfigurasi.
 | Hapus buku berhasil | ![Hapus buku berhasil](screenshots/admin_hapus_data_buku_berhasil.png) |
 | Pencarian buku | ![Pencarian buku](screenshots/admin_pencarian_data_buku.png) |
 | Hasil pencarian ditemukan | ![Buku ditemukan](screenshots/admin_pencarian_data_buku_ditemukan.png) |
-| Hasil pencarian tidak ditemukan | `admin_pencarian_data_buku_tidak_ditemukan.png` |
+| Hasil pencarian tidak ditemukan | ![Buku ditemukan](screenshots/admin_pencarian_data_buku_tidak_ditemukan.png) |
 | Filter buku | ![Filter buku](screenshots/admin_filter_data_buku.png) |
 
 #### Pengelolaan Data Pengguna
@@ -298,7 +298,7 @@ Jika menggunakan VirtualHost, akses domain lokal yang telah dikonfigurasi.
 |---|---|
 | Login responsif | ![Login responsif](screenshots/admin_responsif_login.png) |
 | Login berhasil responsif | ![Login berhasil responsif](screenshots/admin_responsif_login_berhasil.png) |
-| Login gagal responsif | `admin_responsif_login_gagal - Copy.png` |
+| Login gagal responsif | ![Login tidak berhasil responsif](screenshots/admin_responsif_login_gagal - Copy.png) |
 | Dashboard responsif | ![Dashboard responsif](screenshots/admin_responsif_dashboard.png) |
 | Sidebar responsif | ![Sidebar responsif](screenshots/admin_responsif_dashboard_sidebar.png) |
 | Data buku responsif | ![Data buku responsif](screenshots/admin_responsif_data_buku.png) |
