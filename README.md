@@ -274,7 +274,7 @@ Jika menggunakan VirtualHost, akses domain lokal yang telah dikonfigurasi.
 | Hapus buku berhasil | ![Hapus buku berhasil](screenshots/admin_hapus_data_buku_berhasil.png) |
 | Pencarian buku | ![Pencarian buku](screenshots/admin_pencarian_data_buku.png) |
 | Hasil pencarian ditemukan | ![Buku ditemukan](screenshots/admin_pencarian_data_buku_ditemukan.png) |
-| Hasil pencarian tidak ditemukan | `admin_pencarian_data_buku_tidak_ditemukan` |
+| Hasil pencarian tidak ditemukan | `admin_pencarian_data_buku_tidak_ditemukan.png` |
 | Filter buku | ![Filter buku](screenshots/admin_filter_data_buku.png) |
 
 #### Pengelolaan Data Pengguna
@@ -287,7 +287,7 @@ Jika menggunakan VirtualHost, akses domain lokal yang telah dikonfigurasi.
 | Tambah pengguna berhasil | ![Tambah pengguna berhasil](screenshots/admin_buat_data_pengguna_berhasil.png) |
 | Form edit pengguna | ![Edit pengguna](screenshots/admin_perbarui_data_pengguna.png) |
 | Form edit pengguna lanjutan | ![Edit pengguna lanjutan](screenshots/admin_perbarui_data_pengguna_lanjutan.png) |
-| Konfirmasi edit pengguna | `admin_perbarui_data_pengguna_konfirmasi.p` |
+| Konfirmasi edit pengguna | ![Edit pengguna lanjutan](screenshots/admin_perbarui_data_pengguna_konfirmasi.png) |
 | Edit pengguna berhasil | ![Edit pengguna berhasil](screenshots/admin_perbarui_data_pengguna_berhasil.png) |
 | Konfirmasi hapus pengguna | ![Hapus pengguna](screenshots/admin_hapus_data_pengguna.png) |
 | Hapus pengguna berhasil | ![Hapus pengguna berhasil](screenshots/admin_hapus_data_pengguna_berhasil.png) |
