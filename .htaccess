@@ -1,7 +1,10 @@
 Options -Indexes
 
 RewriteEngine On
-RewriteBase /projek-mrkadafi/projek/ebook-it/
+
+# Keep application internals and uploaded scripts out of the web root.
+RewriteRule ^(app|config|database|modules|views)(/|$) - [F,L,NC]
+RewriteRule ^uploads/.*\.(php[0-9]?|phtml|phar)$ - [F,L,NC]
 
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
