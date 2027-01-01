@@ -25,9 +25,9 @@ EBook-IT menyediakan dua jenis hak akses, yaitu **Administrator** dan **User**. 
 ## Demo Aplikasi
 
 - **Website:** [https://ebook-it.masitproject.com/](https://ebook-it.masitproject.com/)
-- **Repository:** [https://ebook-it.masitproject.com/](https://ebook-it.masitproject.com/)
+- **Repository:** [https://github.com/mr-kadafi/ebook-it/tree/main](https://github.com/mr-kadafi/ebook-it/tree/main)
 - **Video dokumentasi YouTube:** [https://www.youtube.com/watch?v=vReVsCYkoAE/](https://www.youtube.com/watch?v=vReVsCYkoAE)
-- **Laporan dokumentasi PDF:** `[Tambahkan tautan file PDF laporan]`
+- **Laporan dokumentasi PDF:** [https://drive.google.com/file/d/1azIlPNsIiSbLCfBjIOWcDEgRIDbrzQD2/view?usp=sharing](https://drive.google.com/file/d/1azIlPNsIiSbLCfBjIOWcDEgRIDbrzQD2/view?usp=sharing)
 
 
 ## Fitur Aplikasi
