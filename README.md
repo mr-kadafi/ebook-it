@@ -263,7 +263,7 @@ Jika menggunakan VirtualHost, akses domain lokal yang telah dikonfigurasi.
 |---|---|
 | Daftar data buku | ![Data buku](screenshots/admin_data_buku.png) |
 | Form tambah buku | ![Tambah buku](screenshots/admin_buat_data_buku.png) |
-| Form tambah buku lanjutan | ![Tambah buku lanjutan](screenshots/admin%20buat%20data%20buku%20lanjutan.png) |
+| Form tambah buku lanjutan | ![Tambah buku lanjutan](screenshots/admin_buat_data_buku_lanjutan.png) |
 | Konfirmasi tambah buku | ![Konfirmasi tambah buku](screenshots/admin_buat_data_konfirmasi.png) |
 | Tambah buku berhasil | ![Tambah buku berhasil](screenshots/admin_buat_data_buku_berhasil.png) |
 | Baca buku | ![Baca buku](screenshots/admin_baca_buku.png) |
