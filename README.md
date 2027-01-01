@@ -25,8 +25,8 @@ EBook-IT menyediakan dua jenis hak akses, yaitu **Administrator** dan **User**. 
 ## Demo Aplikasi
 
 - **Website:** [https://ebook-it.masitproject.com/](https://ebook-it.masitproject.com/)
-- **Repository:** `[Tambahkan URL repository GitHub]`
-- **Video dokumentasi YouTube:** `[Tambahkan URL video YouTube setelah diunggah]`
+- **Repository:** [https://ebook-it.masitproject.com/](https://ebook-it.masitproject.com/)
+- **Video dokumentasi YouTube:** [https://www.youtube.com/watch?v=vReVsCYkoAE/](https://www.youtube.com/watch?v=vReVsCYkoAE)
 - **Laporan dokumentasi PDF:** `[Tambahkan tautan file PDF laporan]`
 
 
@@ -390,14 +390,4 @@ Dokumentasi pendukung proyek:
 1. **Laporan PDF** — berisi penjelasan aplikasi, perancangan, implementasi, dan screenshot fungsional sistem.
 2. **Video YouTube** — berisi demonstrasi penggunaan aplikasi dengan durasi maksimal 10 menit.
 
-Tautan akan dilengkapi setelah file PDF dan video selesai diunggah:
-
-- Laporan PDF: `[Tautan PDF]`
-- Video YouTube: `[Tautan YouTube]`
-
-## Pengumpulan Proyek UAS
-
-Link pengumpulan proyek sesuai ketentuan:
-
-[Form Submit Project UAS Pemrograman Web](https://forms.gle/xoCtWAd2iy1yFTjZ6)
 
